@@ -61,13 +61,13 @@ Still remaining:
 Install dependencies:
 
 ```bash
-npm install
+pnpm install
 ```
 
 Start the Vite dev server:
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 Open:
@@ -81,7 +81,7 @@ http://localhost:5173/dndevs-remake/
 Run the automated test suite:
 
 ```bash
-npm test
+pnpm test
 ```
 
 The tests currently cover:
@@ -98,7 +98,7 @@ The tests currently cover:
 Create a production build:
 
 ```bash
-npm run build
+pnpm build
 ```
 
 ## GitHub Pages deployment
@@ -117,7 +117,7 @@ https://<username>.github.io/dndevs-remake/
 
 This repo includes a GitHub Actions workflow at `.github/workflows/deploy.yml` that:
 
-- installs dependencies with `npm ci`
+- installs dependencies with `pnpm install --frozen-lockfile`
 - runs the test suite
 - builds the Vite app
 - deploys `dist/` to GitHub Pages
